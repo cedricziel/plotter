@@ -21,7 +21,8 @@
       "source": {
         "source": "github",
         "repo": "cedricziel/claude-plugins",
-        "ref": "main"
+        "ref": "main",
+        "sha": "bc6cd3eacff296c813cc1e6ba664c70762cea6c2"
       }
     }
   }
