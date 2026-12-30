@@ -46,7 +46,7 @@
     "workbox-strategies": "^7.4.1"
   },
   "devDependencies": {
-    "@maplibre/maplibre-gl-style-spec": "^26.4.4",
+    "@maplibre/maplibre-gl-style-spec": "^27.7.0",
     "@playwright/test": "^1.66.1",
     "@storybook/addon-a11y": "^11.0.7",
     "@storybook/addon-docs": "^10.6.2",
